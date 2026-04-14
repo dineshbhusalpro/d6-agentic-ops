@@ -1,0 +1,21 @@
+{
+  "name": "Nike",
+  "industry": "Athletic Apparel & Footwear",
+  "website": "nike.com",
+  "estimated_monthly_ad_spend": "$50M-$80M",
+  "primary_channels": ["paid_social", "display", "search", "influencer", "connected_tv"],
+  "annual_revenue": "$51.2B",
+  "target_audience": "Athletes and fitness enthusiasts aged 15-45, with secondary audience of fashion-conscious consumers",
+  "brand_voice": "Inspiring, bold, empowering — 'Just Do It' ethos",
+  "key_products": ["footwear", "performance apparel", "sports equipment", "Nike+ digital platform", "Jordan Brand"],
+  "social_presence": {
+    "instagram_followers": "306M",
+    "twitter_followers": "9.7M",
+    "tiktok_followers": "15M",
+    "youtube_subscribers": "2.1M",
+    "engagement_rate_avg": "2.4%"
+  },
+  "key_markets": ["United States", "Europe", "China", "APAC"],
+  "major_partnerships": ["NFL", "NBA", "FIFA", "major university sports programs"],
+  "digital_maturity": "high"
+}

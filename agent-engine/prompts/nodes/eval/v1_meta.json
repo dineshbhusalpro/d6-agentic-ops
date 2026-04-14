@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "created_at": "2026-04-11",
+  "author": "Dinesh Bhusal",
+  "description": "LLM-as-judge eval prompt for scoring onboarding reports 1-5 on 4 dimensions",
+  "model": "settings.model_eval_judge",
+  "avg_eval_score": null,
+  "notes": "Uses $research_json and $report_json placeholders. Returns completeness/actionability/accuracy/clarity scores."
+}

@@ -1,0 +1,86 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "d6-agent-ops-engine"
+version = "1.0.0"
+description = "AI agent engine for d6-agent-ops — LangGraph + Claude + pgvector"
+requires-python = ">=3.11"
+dependencies = [
+    # FastAPI + ASGI
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "sse-starlette>=1.8.2",
+
+    # LangGraph + LangChain core (no provider SDK)
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+
+    # Configuration
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "python-dotenv>=1.0.0",
+
+    # Database (PostgreSQL + pgvector)
+    "asyncpg>=0.29.0",
+    "psycopg2-binary>=2.9.9",
+
+    # Langfuse observability — pinned to v2: v3+ removed the low-level trace/span/generation API
+    "langfuse>=2.36.0,<3.0.0",
+
+    # Voyage AI embeddings
+    "voyageai>=0.2.3",
+
+    # HTTP client
+    "httpx>=0.26.0",
+
+    # Utilities
+    "python-multipart>=0.0.6",
+]
+
+[project.optional-dependencies]
+# Install the provider you need — SDK is loaded lazily at runtime
+anthropic = [
+    "anthropic>=0.40.0",
+    "langchain-anthropic>=0.3.0",
+]
+google = [
+    "google-genai>=1.0.0",
+]
+bedrock = [
+    "boto3>=1.35.0",
+]
+# Convenience: install all three providers at once
+all-providers = [
+    "d6-agent-ops-engine[anthropic,google,bedrock]",
+]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "black>=23.12.0",
+    "ruff>=0.1.8",
+    "mypy>=1.8.0",
+    "httpx>=0.26.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

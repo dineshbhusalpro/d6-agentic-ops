@@ -1,0 +1,81 @@
+{
+  "nike": {
+    "client_name": "Nike",
+    "industry": "Athletic Apparel & Footwear",
+    "website": "nike.com",
+    "estimated_monthly_ad_spend": "$50M-$80M",
+    "primary_channels": ["paid_social", "display", "search", "influencer", "connected_tv"],
+    "annual_revenue": "$51.2B (FY2024 estimate)",
+    "target_audience": "Athletes and fitness enthusiasts 15-45, secondary: fashion-conscious consumers",
+    "brand_voice": "Inspiring, bold, empowering",
+    "key_products": ["footwear", "performance apparel", "Nike+ digital platform", "Jordan Brand"],
+    "digital_presence_strength": "Very strong — direct-to-consumer app ecosystem",
+    "current_focus": "Accelerating digital/DTC channels after pulling back from wholesale"
+  },
+  "tesla": {
+    "client_name": "Tesla",
+    "industry": "Electric Vehicles & Clean Energy",
+    "website": "tesla.com",
+    "estimated_monthly_ad_spend": "$5M-$15M",
+    "primary_channels": ["organic_social", "pr", "search", "word_of_mouth"],
+    "annual_revenue": "$97.7B (FY2024 estimate)",
+    "target_audience": "Tech-forward early adopters, premium vehicle buyers 30-55",
+    "brand_voice": "Visionary, technical, direct",
+    "key_products": ["Model Y", "Model 3", "Cybertruck", "Powerwall", "Solar Roof"],
+    "digital_presence_strength": "Strong organic but limited paid advertising historically",
+    "current_focus": "Expanding paid channels as competition increases"
+  },
+  "airbnb": {
+    "client_name": "Airbnb",
+    "industry": "Travel & Accommodation Marketplace",
+    "website": "airbnb.com",
+    "estimated_monthly_ad_spend": "$30M-$50M",
+    "primary_channels": ["search", "display", "paid_social", "affiliate", "email"],
+    "annual_revenue": "$9.9B (FY2024 estimate)",
+    "target_audience": "Travelers 25-45 seeking unique experiences; property hosts",
+    "brand_voice": "Warm, authentic, community-focused",
+    "key_products": ["home rental", "experiences", "long-term stays"],
+    "digital_presence_strength": "Very strong — SEO and performance marketing mature",
+    "current_focus": "Host acquisition and experiences growth"
+  },
+  "spotify": {
+    "client_name": "Spotify",
+    "industry": "Music Streaming & Audio",
+    "website": "spotify.com",
+    "estimated_monthly_ad_spend": "$20M-$40M",
+    "primary_channels": ["paid_social", "display", "programmatic", "podcast_ads", "ooh"],
+    "annual_revenue": "$15.7B (FY2024 estimate)",
+    "target_audience": "Music and podcast listeners 18-35, freemium-to-premium conversion",
+    "brand_voice": "Playful, culturally relevant, data-driven",
+    "key_products": ["Spotify Free", "Spotify Premium", "Spotify for Podcasters"],
+    "digital_presence_strength": "Strong — Spotify Wrapped is a viral annual phenomenon",
+    "current_focus": "Podcast monetization and international expansion"
+  },
+  "stripe": {
+    "client_name": "Stripe",
+    "industry": "Financial Technology (Payments Infrastructure)",
+    "website": "stripe.com",
+    "estimated_monthly_ad_spend": "$8M-$20M",
+    "primary_channels": ["search", "content_marketing", "developer_communities", "linkedin", "events"],
+    "annual_revenue": "$14.4B (FY2024 estimate)",
+    "target_audience": "Developers, CTOs, technical founders at startups and enterprise",
+    "brand_voice": "Developer-first, technical depth, elegant simplicity",
+    "key_products": ["Stripe Payments", "Stripe Connect", "Stripe Billing", "Stripe Radar"],
+    "digital_presence_strength": "Strong in developer channels; lower consumer visibility",
+    "current_focus": "Enterprise expansion and financial services products"
+  },
+  "_default": {
+    "client_name": "Unknown Client",
+    "industry": "Unknown — discovery required",
+    "website": "Not on file",
+    "estimated_monthly_ad_spend": "Unknown — requires discovery call",
+    "primary_channels": ["search", "social"],
+    "annual_revenue": "Unknown",
+    "target_audience": "Unknown — requires discovery",
+    "brand_voice": "Unknown",
+    "key_products": [],
+    "digital_presence_strength": "Unknown",
+    "current_focus": "Onboarding discovery required",
+    "note": "Client not found in database — data based on generic defaults"
+  }
+}

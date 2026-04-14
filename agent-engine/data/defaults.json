@@ -1,0 +1,16 @@
+{
+  "_comment": "Global fallback values used when a client is not in the database",
+  "name": "Unknown Client",
+  "industry": "Unknown",
+  "website": "unknown",
+  "estimated_monthly_ad_spend": "Unknown — requires discovery",
+  "primary_channels": ["search", "social"],
+  "annual_revenue": "Unknown",
+  "target_audience": "Unknown — requires discovery",
+  "brand_voice": "Unknown",
+  "key_products": [],
+  "social_presence": {
+    "note": "Data not available for this client"
+  },
+  "digital_maturity": "unknown"
+}

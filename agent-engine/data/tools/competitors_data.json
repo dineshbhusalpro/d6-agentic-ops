@@ -1,0 +1,161 @@
+{
+  "nike": {
+    "client_name": "Nike",
+    "competitors": [
+      {
+        "name": "Adidas",
+        "strength": "Strong cultural relevance (Yeezy era); deep football/soccer heritage; growing women's line",
+        "weakness": "Digital/DTC execution lags Nike; brand identity diluted post-Yeezy fallout",
+        "estimated_monthly_ad_spend": "$30M-$50M",
+        "primary_channels": ["paid_social", "influencer", "display", "search"],
+        "market_share_estimate": "22%"
+      },
+      {
+        "name": "Lululemon",
+        "strength": "Dominates premium athleisure/yoga market; extremely loyal community; high margins",
+        "weakness": "Limited footwear; narrower demographic (primarily women 25-45); premium price limits scale",
+        "estimated_monthly_ad_spend": "$8M-$15M",
+        "primary_channels": ["organic_social", "influencer", "email", "paid_social"],
+        "market_share_estimate": "8%"
+      },
+      {
+        "name": "Under Armour",
+        "strength": "Strong in performance sports; authentic athlete credibility",
+        "weakness": "Brand perception struggles; DTC pivot uneven; lower social engagement",
+        "estimated_monthly_ad_spend": "$5M-$10M",
+        "primary_channels": ["search", "display", "paid_social"],
+        "market_share_estimate": "5%"
+      }
+    ]
+  },
+  "tesla": {
+    "client_name": "Tesla",
+    "competitors": [
+      {
+        "name": "BYD",
+        "strength": "Largest EV manufacturer globally by volume; aggressive pricing; strong in China",
+        "weakness": "Limited brand recognition outside China; perception gap in premium segments",
+        "estimated_monthly_ad_spend": "$10M-$20M",
+        "primary_channels": ["display", "paid_social", "search"],
+        "market_share_estimate": "18% global EV"
+      },
+      {
+        "name": "Rivian",
+        "strength": "Strong truck/SUV segment appeal; Amazon partnership; cult following among outdoor enthusiasts",
+        "weakness": "Production scaling challenges; not yet profitable; limited model range",
+        "estimated_monthly_ad_spend": "$5M-$10M",
+        "primary_channels": ["pr", "organic_social", "search"],
+        "market_share_estimate": "2% US EV"
+      },
+      {
+        "name": "Ford (F-150 Lightning / Mustang Mach-E)",
+        "strength": "Brand trust; dealer network; F-150 Lightning appeals to truck buyers reluctant to try pure EV brands",
+        "weakness": "EV commitment questioned; hybrid messaging confuses consumers",
+        "estimated_monthly_ad_spend": "$40M-$80M total (all vehicles)",
+        "primary_channels": ["tv", "display", "search", "dealer_coop"],
+        "market_share_estimate": "7% US EV"
+      }
+    ]
+  },
+  "airbnb": {
+    "client_name": "Airbnb",
+    "competitors": [
+      {
+        "name": "Booking.com / Booking Holdings",
+        "strength": "Largest OTA globally; massive inventory; strong in Europe and international",
+        "weakness": "Less differentiated for unique/local experiences; hotel-heavy perception",
+        "estimated_monthly_ad_spend": "$100M-$150M",
+        "primary_channels": ["search", "display", "metasearch", "affiliate"],
+        "market_share_estimate": "Dominant in OTA"
+      },
+      {
+        "name": "Vrbo / Expedia Group",
+        "strength": "Strong in family vacation rentals; Expedia ecosystem cross-sell; US market strength",
+        "weakness": "Less global; weaker in urban short-term rentals; brand less differentiated from generic booking",
+        "estimated_monthly_ad_spend": "$30M-$60M",
+        "primary_channels": ["search", "tv", "display", "email"],
+        "market_share_estimate": "15% vacation rental US"
+      },
+      {
+        "name": "Marriott / Traditional Hotels",
+        "strength": "Loyalty programs; consistency guarantee; business travel dominance",
+        "weakness": "Higher price per night vs comparable Airbnb; less 'unique experience' positioning",
+        "estimated_monthly_ad_spend": "$50M-$100M",
+        "primary_channels": ["search", "email", "display", "loyalty_programs"],
+        "market_share_estimate": "Dominant in hotel segment"
+      }
+    ]
+  },
+  "spotify": {
+    "client_name": "Spotify",
+    "competitors": [
+      {
+        "name": "Apple Music",
+        "strength": "Deep iOS integration; lossless audio; growing playlist curation; loyal Apple ecosystem users",
+        "weakness": "No free tier; weaker social/discovery features; less data-driven personalization",
+        "estimated_monthly_ad_spend": "$15M-$30M",
+        "primary_channels": ["display", "apple_ecosystem", "search"],
+        "market_share_estimate": "15% streaming"
+      },
+      {
+        "name": "YouTube Music / YouTube",
+        "strength": "Largest music video library; free tier with ads; YouTube Premium bundle; Google ecosystem",
+        "weakness": "Audio-first experience weaker; recommendation quality inconsistent; UI less refined",
+        "estimated_monthly_ad_spend": "N/A (part of Google Ads ecosystem)",
+        "primary_channels": ["youtube_ads", "display", "search"],
+        "market_share_estimate": "8% streaming subscribers"
+      },
+      {
+        "name": "Amazon Music",
+        "strength": "Prime bundle inclusion; Alexa integration; growing podcast investment",
+        "weakness": "Perception as secondary/bundled product; discovery features lag; lower social presence",
+        "estimated_monthly_ad_spend": "$10M-$20M",
+        "primary_channels": ["amazon_owned", "display", "alexa"],
+        "market_share_estimate": "9% streaming"
+      }
+    ]
+  },
+  "stripe": {
+    "client_name": "Stripe",
+    "competitors": [
+      {
+        "name": "Adyen",
+        "strength": "Enterprise-first; superior for global/omnichannel; strong in Europe; publicly traded credibility",
+        "weakness": "Minimum volume requirements exclude SMBs; less developer-friendly than Stripe",
+        "estimated_monthly_ad_spend": "$3M-$8M",
+        "primary_channels": ["linkedin", "events", "content_marketing", "search"],
+        "market_share_estimate": "Strong in enterprise"
+      },
+      {
+        "name": "PayPal / Braintree",
+        "strength": "Consumer brand recognition; PayPal button conversion lift; Venmo integration",
+        "weakness": "Developer experience lags Stripe; pricing less competitive at scale; legacy architecture",
+        "estimated_monthly_ad_spend": "$20M-$40M",
+        "primary_channels": ["search", "display", "paid_social", "email"],
+        "market_share_estimate": "Dominant consumer payments"
+      },
+      {
+        "name": "Square / Block",
+        "strength": "Strong SMB presence; in-person POS leader; Cash App synergy; full ecosystem",
+        "weakness": "Less suited for complex developer use cases; enterprise features behind Stripe",
+        "estimated_monthly_ad_spend": "$10M-$20M",
+        "primary_channels": ["search", "paid_social", "content_marketing"],
+        "market_share_estimate": "Strong SMB in-person"
+      }
+    ]
+  },
+  "_default": {
+    "client_name": "Unknown Client",
+    "competitors": [
+      {
+        "name": "Unknown Competitor 1",
+        "strength": "Discovery required",
+        "weakness": "Discovery required",
+        "estimated_monthly_ad_spend": "Unknown",
+        "primary_channels": [],
+        "market_share_estimate": "Unknown"
+      }
+    ],
+    "note": "Client not in database — competitor analysis requires discovery"
+  }
+}

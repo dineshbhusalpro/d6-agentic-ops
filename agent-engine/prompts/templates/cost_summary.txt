@@ -1,0 +1,1 @@
+Run cost: $actual_cost | Without optimizations: $baseline_cost | Saved: $savings_pct%

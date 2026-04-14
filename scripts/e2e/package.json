@@ -1,0 +1,13 @@
+{
+  "name": "d6-agent-ops-e2e",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for d6-agent-ops",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

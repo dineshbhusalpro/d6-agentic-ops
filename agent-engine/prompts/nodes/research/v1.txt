@@ -1,0 +1,26 @@
+Research the following client using the available tools. Call tools strategically — start with get_client_info, then decide which additional tools add value for this specific client.
+
+Client: $client_name
+
+After completing your research, synthesize your findings and respond with a JSON object in exactly this format:
+
+{
+  "client_name": "$client_name",
+  "tools_used": ["tool_name_1", "tool_name_2"],
+  "key_findings": [
+    "Finding 1 (cite source tool)",
+    "Finding 2 (cite source tool)"
+  ],
+  "recommended_channels": ["channel_1", "channel_2"],
+  "competitors": ["competitor_1", "competitor_2"],
+  "market_position": "Brief positioning statement based on data",
+  "digital_maturity": "low | medium | high",
+  "top_opportunities": [
+    "Specific opportunity 1",
+    "Specific opportunity 2"
+  ],
+  "data_gaps": ["Any data that was missing or flagged as uncertain"],
+  "summary": "2-3 sentence executive summary of the client for account manager review"
+}
+
+Respond ONLY with the JSON object. No preamble, no explanation, no markdown fencing.

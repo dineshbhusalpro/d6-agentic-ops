@@ -1,0 +1,111 @@
+{
+  "nike": {
+    "industry": "Athletic Apparel & Footwear",
+    "market_size_usd": "$400B global sportswear (2024 estimate)",
+    "annual_growth_rate": "5.8%",
+    "key_trends": [
+      "DTC (direct-to-consumer) channel growth outpacing wholesale",
+      "Athleisure blur between performance and lifestyle wear",
+      "Sustainability/recycled materials becoming table stakes",
+      "Digital try-on and AR commerce growing",
+      "Resale/secondary market expanding (StockX, GOAT)"
+    ],
+    "emerging_channels": ["connected_tv", "retail_media_networks", "live_commerce", "gaming_integrations"],
+    "declining_channels": ["traditional_tv_spots", "print_magazine"],
+    "seasonal_patterns": {
+      "peak": "Back-to-school (Aug-Sep), Holiday (Nov-Dec), New Year fitness (Jan)",
+      "trough": "Feb-Mar, Jun-Jul"
+    },
+    "regulatory_notes": "GDPR/CCPA impact on social targeting; FTC influencer disclosure rules tightening"
+  },
+  "tesla": {
+    "industry": "Electric Vehicles & Clean Energy",
+    "market_size_usd": "$500B global EV market (2024), projected $1.7T by 2030",
+    "annual_growth_rate": "21.7%",
+    "key_trends": [
+      "Price wars intensifying — BYD aggressive on cost",
+      "Charging infrastructure expansion unlocking range anxiety concerns",
+      "Software-defined vehicle features becoming key differentiator",
+      "Fleet/B2B EV adoption accelerating",
+      "Energy storage (home + grid) growing alongside vehicles"
+    ],
+    "emerging_channels": ["connected_tv", "youtube", "reddit_communities", "automotive_review_sites"],
+    "declining_channels": ["traditional_dealer_advertising", "print_automotive_magazines"],
+    "seasonal_patterns": {
+      "peak": "Q1 (delivery push), Q4 (year-end purchase decisions)",
+      "trough": "Q2-Q3 historically softer for big-ticket auto"
+    },
+    "regulatory_notes": "IRA EV tax credits (US) significantly impact purchase decisions; varying state incentives"
+  },
+  "airbnb": {
+    "industry": "Travel & Accommodation Marketplace",
+    "market_size_usd": "$120B short-term rental market (2024)",
+    "annual_growth_rate": "9.3%",
+    "key_trends": [
+      "Workcation and remote work travel extending stay durations",
+      "Experiential travel prioritized over traditional tourism",
+      "Urban STR regulation tightening in many cities",
+      "AI-powered travel planning changing discovery funnel",
+      "Sustainability credentials increasingly important for traveler choice"
+    ],
+    "emerging_channels": ["travel_influencer_partnerships", "tiktok_travel", "ai_travel_assistants", "connected_tv"],
+    "declining_channels": ["travel_agency_referrals", "print_travel_guides"],
+    "seasonal_patterns": {
+      "peak": "Jun-Aug (summer), Dec-Jan (holiday travel)",
+      "trough": "Feb-Mar, Oct-Nov"
+    },
+    "regulatory_notes": "Growing STR regulations in NYC, Barcelona, Amsterdam, Barcelona may affect host supply"
+  },
+  "spotify": {
+    "industry": "Music Streaming & Digital Audio",
+    "market_size_usd": "$34B music streaming (2024), podcast advertising $4.5B",
+    "annual_growth_rate": "12.4%",
+    "key_trends": [
+      "Podcast advertising growing faster than music streaming",
+      "AI-generated music creating rights complexity",
+      "Audiobooks adding new content dimension",
+      "Creator economy expansion — more independent artist content",
+      "Social/short-form audio competing with long-form"
+    ],
+    "emerging_channels": ["tiktok_music_discovery", "creator_partnerships", "in-app_advertising"],
+    "declining_channels": ["radio_advertising", "physical_music_retail"],
+    "seasonal_patterns": {
+      "peak": "Q4 (Wrapped launch drives massive organic engagement), Summer playlists",
+      "trough": "Q1-Q2 outside major releases"
+    },
+    "regulatory_notes": "DSP royalty rates under review; EU AI Act may affect algorithmic recommendations"
+  },
+  "stripe": {
+    "industry": "Financial Technology (Payments Infrastructure)",
+    "market_size_usd": "$180B global digital payments infrastructure (2024)",
+    "annual_growth_rate": "14.2%",
+    "key_trends": [
+      "Embedded finance — payments built into non-financial products",
+      "BNPL (Buy Now Pay Later) integration becoming standard",
+      "AI fraud detection becoming table stakes",
+      "Real-time payments (FedNow, ISO 20022) expanding",
+      "Cross-border payments friction reducing"
+    ],
+    "emerging_channels": ["developer_community_marketing", "linkedin_b2b_ads", "podcast_sponsorships_tech"],
+    "declining_channels": ["trade_show_heavy_spending", "print_fintech_publications"],
+    "seasonal_patterns": {
+      "peak": "Q4 (e-commerce peak drives payment volume), Q1 (new SaaS contract cycles)",
+      "trough": "Q3 (summer slowdown for B2B)"
+    },
+    "regulatory_notes": "PSD3 (EU), FCA regulation (UK), CFPB oversight (US) all evolving; open banking mandates"
+  },
+  "_default": {
+    "industry": "Unknown",
+    "market_size_usd": "Unknown — discovery required",
+    "annual_growth_rate": "Unknown",
+    "key_trends": ["Discovery required to identify industry-specific trends"],
+    "emerging_channels": ["search", "social_media"],
+    "declining_channels": [],
+    "seasonal_patterns": {
+      "peak": "Unknown",
+      "trough": "Unknown"
+    },
+    "regulatory_notes": "General: GDPR, CCPA, FTC guidelines apply to most digital advertising",
+    "note": "Client industry not recognized — generic market data provided"
+  }
+}

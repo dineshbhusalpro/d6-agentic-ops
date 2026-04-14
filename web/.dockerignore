@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+.gitignore
+CLAUDE.md
+frontend/
+*.md

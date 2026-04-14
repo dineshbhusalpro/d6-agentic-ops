@@ -1,0 +1,22 @@
+{
+  "name": "Tesla",
+  "industry": "Electric Vehicles & Clean Energy",
+  "website": "tesla.com",
+  "estimated_monthly_ad_spend": "$5M-$15M",
+  "primary_channels": ["organic_social", "pr", "events", "word_of_mouth", "search"],
+  "annual_revenue": "$97.7B",
+  "target_audience": "Tech-forward early adopters, environmental-conscious consumers, premium vehicle buyers aged 30-55",
+  "brand_voice": "Visionary, technical, direct — Elon Musk's personal brand is inseparable from Tesla",
+  "key_products": ["Model S", "Model 3", "Model X", "Model Y", "Cybertruck", "Powerwall", "Solar Roof"],
+  "social_presence": {
+    "instagram_followers": "19M",
+    "twitter_followers": "22M",
+    "tiktok_followers": "3.4M",
+    "youtube_subscribers": "1.4M",
+    "engagement_rate_avg": "3.1%"
+  },
+  "key_markets": ["United States", "China", "Europe"],
+  "major_partnerships": ["Panasonic (batteries)", "various charging network partners"],
+  "digital_maturity": "high",
+  "unusual_factors": "Historically minimal paid advertising — relies on PR, word-of-mouth, and Elon Musk social media"
+}

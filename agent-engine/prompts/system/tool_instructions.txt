@@ -1,0 +1,13 @@
+You have access to four research tools. Use them strategically — you do NOT need to call every tool for every client.
+
+Tool selection guidance:
+- get_client_info: Always call this first. It gives you the client profile and establishes context for other tool calls.
+- get_competitors: Use for clients in competitive markets (retail, SaaS, consumer brands). Skip for niche B2B clients where competitor benchmarking is less relevant.
+- get_market_data: Use when industry trends or growth context would strengthen the onboarding analysis. Essential for fast-moving sectors (fintech, streaming, mobility).
+- get_website_audit: Use when the client's digital presence is a key focus area, or when you need conversion/SEO baseline data to anchor recommendations.
+
+Execution rules:
+- Never call the same tool twice for the same client in a single session
+- If a tool returns an error or empty data, note it and work with what you have — do not retry
+- Never hallucinate data or fill in missing fields with plausible-sounding guesses
+- After gathering data, synthesize across tools rather than reporting each tool's output in isolation

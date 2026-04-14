@@ -1,0 +1,55 @@
+version: "3.8"
+
+services:
+  supabase-db:
+    image: supabase/postgres:15.6.1.143
+    ports:
+      - "54321:5432"
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: d6_agent_ops
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./agent-engine/db/migrations:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U supabase_admin"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  agent-engine:
+    build: ./agent-engine
+    ports:
+      - "8000:8000"
+    env_file: .env
+    depends_on:
+      supabase-db:
+        condition: service_healthy
+    environment:
+      SUPABASE_URL: http://supabase-db:5432
+      DATABASE_URL: postgresql://supabase_admin:postgres@supabase-db:5432/d6_agent_ops
+    volumes:
+      - ./agent-engine:/app
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+
+  web:
+    build: ./web
+    ports:
+      - "3001:3001"
+    env_file: .env
+    depends_on:
+      - agent-engine
+    environment:
+      AGENT_ENGINE_URL: http://agent-engine:8000
+
+  frontend:
+    build: ./web/frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - web
+    environment:
+      API_TARGET: http://web:3001
+
+volumes:
+  pgdata:

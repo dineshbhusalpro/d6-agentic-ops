@@ -1,0 +1,22 @@
+{
+  "name": "Airbnb",
+  "industry": "Travel & Accommodation Marketplace",
+  "website": "airbnb.com",
+  "estimated_monthly_ad_spend": "$30M-$50M",
+  "primary_channels": ["search", "display", "paid_social", "affiliate", "email", "pr"],
+  "annual_revenue": "$9.9B",
+  "target_audience": "Travelers aged 25-45 seeking unique experiences, plus property hosts as a secondary audience",
+  "brand_voice": "Warm, authentic, community-focused — 'Belong Anywhere'",
+  "key_products": ["short-term home rental", "experiences", "Airbnb Rooms", "long-term stays"],
+  "social_presence": {
+    "instagram_followers": "5.6M",
+    "twitter_followers": "2.1M",
+    "tiktok_followers": "1.2M",
+    "youtube_subscribers": "380K",
+    "engagement_rate_avg": "1.8%"
+  },
+  "key_markets": ["United States", "Europe", "Southeast Asia", "Australia"],
+  "major_partnerships": ["various tourism boards", "American Express travel"],
+  "digital_maturity": "high",
+  "seasonality": "Strong Q2-Q3 peak (summer travel), Q4 uptick for holiday travel"
+}

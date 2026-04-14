@@ -1,0 +1,5 @@
+Relevant context from past interactions with this client:
+
+$memories
+
+Total memories retrieved: $memory_count

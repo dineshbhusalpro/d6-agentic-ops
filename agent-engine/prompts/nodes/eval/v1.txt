@@ -1,0 +1,32 @@
+You are an evaluator assessing the quality of a marketing agency onboarding report. Score the report on four dimensions using a 1-5 scale where 1=poor, 3=adequate, 5=excellent.
+
+Source research data (ground truth):
+$research_json
+
+Report to evaluate:
+$report_json
+
+Score each dimension and respond with a JSON object in exactly this format:
+
+{
+  "completeness": <1-5>,
+  "actionability": <1-5>,
+  "accuracy": <1-5>,
+  "clarity": <1-5>,
+  "overall": <average of the four scores, 1 decimal place>,
+  "issues": [
+    "Specific issue found (if any)"
+  ],
+  "suggestions": [
+    "Specific improvement suggestion (if any)"
+  ],
+  "eval_rationale": "2-3 sentence explanation of the overall score"
+}
+
+Scoring guide:
+- completeness: Did the report cover all key areas (overview, competitive, recommendations, next steps)?
+- actionability: Are recommendations specific, prioritized, and grounded in the data? Could an account manager act on them today?
+- accuracy: Is the report consistent with the research data? Any factual errors or unsupported claims?
+- clarity: Is the writing clear, concise, and professional? Would a non-technical account manager understand it?
+
+Respond ONLY with the JSON object. No preamble, no markdown.

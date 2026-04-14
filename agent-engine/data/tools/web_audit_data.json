@@ -1,0 +1,196 @@
+{
+  "nike": {
+    "client_name": "Nike",
+    "website": "nike.com",
+    "site_speed_score": 68,
+    "mobile_score": 71,
+    "seo_score": 84,
+    "accessibility_score": 79,
+    "core_web_vitals": {
+      "lcp_ms": 2800,
+      "fid_ms": 45,
+      "cls": 0.08,
+      "overall": "Needs Improvement"
+    },
+    "conversion_rate_estimate": "2.8%",
+    "top_landing_pages": [
+      "/running/shoes/",
+      "/jordan/",
+      "/sale/",
+      "/training/",
+      "/collections/new-releases/"
+    ],
+    "issues_found": [
+      "Image optimization — large uncompressed hero images slowing LCP",
+      "JavaScript bundle size — third-party scripts adding ~400ms",
+      "Mobile tap targets too small on category navigation"
+    ],
+    "strengths": [
+      "Strong structured data / schema markup",
+      "Excellent internal linking architecture",
+      "NikePlus app deep-link integration"
+    ],
+    "backlink_strength": "Excellent — DA 91",
+    "organic_traffic_estimate": "35M monthly visits",
+    "paid_search_presence": "Very strong — top positions for all brand terms and category terms"
+  },
+  "tesla": {
+    "client_name": "Tesla",
+    "website": "tesla.com",
+    "site_speed_score": 59,
+    "mobile_score": 64,
+    "seo_score": 76,
+    "accessibility_score": 71,
+    "core_web_vitals": {
+      "lcp_ms": 3400,
+      "fid_ms": 120,
+      "cls": 0.15,
+      "overall": "Poor"
+    },
+    "conversion_rate_estimate": "0.8% (design consultation / test drive booking)",
+    "top_landing_pages": [
+      "/modely/",
+      "/model3/",
+      "/cybertruck/",
+      "/powerwall/",
+      "/charging/"
+    ],
+    "issues_found": [
+      "Heavy video assets on landing pages causing poor LCP",
+      "Limited blog/content SEO — relying on brand search",
+      "CLS issues from late-loading configurator components",
+      "No FAQ schema markup — missing rich result opportunities"
+    ],
+    "strengths": [
+      "Minimal design reduces distraction",
+      "Strong brand search volume compensates for organic gaps",
+      "Excellent product configurator UX"
+    ],
+    "backlink_strength": "Strong — DA 88",
+    "organic_traffic_estimate": "18M monthly visits",
+    "paid_search_presence": "Minimal historically — testing Google Shopping and search ads in 2024"
+  },
+  "airbnb": {
+    "client_name": "Airbnb",
+    "website": "airbnb.com",
+    "site_speed_score": 73,
+    "mobile_score": 82,
+    "seo_score": 91,
+    "accessibility_score": 88,
+    "core_web_vitals": {
+      "lcp_ms": 2100,
+      "fid_ms": 28,
+      "cls": 0.04,
+      "overall": "Good"
+    },
+    "conversion_rate_estimate": "3.4% (search to booking initiation)",
+    "top_landing_pages": [
+      "/s/experiences/",
+      "/s/homes/",
+      "/rooms/",
+      "/help/",
+      "/host/"
+    ],
+    "issues_found": [
+      "Mobile filter UX creates friction in search refinement",
+      "Map view performance degrades with many listings",
+      "Host onboarding funnel has 4+ step drop-off"
+    ],
+    "strengths": [
+      "Exceptional SEO architecture — location pages rank for every city",
+      "Strong Core Web Vitals — engineering investment evident",
+      "Excellent structured data (HotelRoom, LodgingBusiness schemas)"
+    ],
+    "backlink_strength": "Excellent — DA 93",
+    "organic_traffic_estimate": "72M monthly visits",
+    "paid_search_presence": "Very strong — dominant on branded + competitor terms"
+  },
+  "spotify": {
+    "client_name": "Spotify",
+    "website": "spotify.com",
+    "site_speed_score": 81,
+    "mobile_score": 76,
+    "seo_score": 78,
+    "accessibility_score": 83,
+    "core_web_vitals": {
+      "lcp_ms": 1800,
+      "fid_ms": 22,
+      "cls": 0.06,
+      "overall": "Good"
+    },
+    "conversion_rate_estimate": "5.1% (web visit to app install / signup)",
+    "top_landing_pages": [
+      "/premium/",
+      "/wrapped/",
+      "/artist/",
+      "/charts/",
+      "/download/"
+    ],
+    "issues_found": [
+      "spotify.com primarily acts as a conversion page to app — limited content depth",
+      "Artist pages indexed but thin content reduces SEO value",
+      "International landing pages have inconsistent loading performance"
+    ],
+    "strengths": [
+      "Fast load times — heavily optimized",
+      "Excellent mobile experience (PWA quality)",
+      "Wrapped microsite is SEO/social viral phenomenon annually"
+    ],
+    "backlink_strength": "Excellent — DA 92",
+    "organic_traffic_estimate": "41M monthly visits",
+    "paid_search_presence": "Strong on brand; app install campaigns dominant"
+  },
+  "stripe": {
+    "client_name": "Stripe",
+    "website": "stripe.com",
+    "site_speed_score": 92,
+    "mobile_score": 88,
+    "seo_score": 88,
+    "accessibility_score": 91,
+    "core_web_vitals": {
+      "lcp_ms": 1200,
+      "fid_ms": 15,
+      "cls": 0.02,
+      "overall": "Good"
+    },
+    "conversion_rate_estimate": "4.2% (visit to signup / API key activation)",
+    "top_landing_pages": [
+      "/payments/",
+      "/billing/",
+      "/connect/",
+      "/docs/",
+      "/pricing/"
+    ],
+    "issues_found": [
+      "Documentation site (docs.stripe.com) separate from main site — link equity fragmented",
+      "Pricing page complexity creates decision fatigue for SMBs"
+    ],
+    "strengths": [
+      "Exceptional technical performance — engineering-grade site",
+      "Outstanding documentation SEO — ranks for thousands of dev queries",
+      "Interactive demos convert developers without sales friction"
+    ],
+    "backlink_strength": "Very strong — DA 90, exceptionally strong developer community backlinks",
+    "organic_traffic_estimate": "22M monthly visits",
+    "paid_search_presence": "Targeted — search on competitor terms and specific payment infrastructure queries"
+  },
+  "_default": {
+    "client_name": "Unknown Client",
+    "website": "Not on file",
+    "site_speed_score": null,
+    "mobile_score": null,
+    "seo_score": null,
+    "accessibility_score": null,
+    "core_web_vitals": {
+      "overall": "Not available"
+    },
+    "conversion_rate_estimate": "Unknown",
+    "top_landing_pages": [],
+    "issues_found": ["Website audit not available — discovery required"],
+    "strengths": [],
+    "backlink_strength": "Unknown",
+    "organic_traffic_estimate": "Unknown",
+    "paid_search_presence": "Unknown",
+    "note": "Client website data not in database — manual audit recommended"
+  }
+}

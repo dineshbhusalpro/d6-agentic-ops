@@ -1,0 +1,23 @@
+{
+  "name": "Stripe",
+  "industry": "Financial Technology (Payments Infrastructure)",
+  "website": "stripe.com",
+  "estimated_monthly_ad_spend": "$8M-$20M",
+  "primary_channels": ["search", "content_marketing", "developer_communities", "events", "display", "linkedin"],
+  "annual_revenue": "$14.4B",
+  "target_audience": "Developers, CTOs, and technical founders at startups and enterprise companies building payment flows",
+  "brand_voice": "Developer-first, technical depth, elegant simplicity — 'Payments infrastructure for the internet'",
+  "key_products": ["Stripe Payments", "Stripe Connect", "Stripe Billing", "Stripe Atlas", "Stripe Terminal", "Stripe Radar"],
+  "social_presence": {
+    "instagram_followers": "180K",
+    "twitter_followers": "780K",
+    "tiktok_followers": "45K",
+    "youtube_subscribers": "72K",
+    "engagement_rate_avg": "1.2%"
+  },
+  "key_markets": ["United States", "Europe", "Southeast Asia", "Australia/NZ"],
+  "major_partnerships": ["Shopify", "Amazon", "various e-commerce platforms"],
+  "digital_maturity": "high",
+  "b2b_focus": true,
+  "primary_acquisition": "Developer-led growth — product quality and documentation drive organic adoption"
+}

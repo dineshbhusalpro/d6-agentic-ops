@@ -1,0 +1,22 @@
+{
+  "name": "Spotify",
+  "industry": "Music Streaming & Audio",
+  "website": "spotify.com",
+  "estimated_monthly_ad_spend": "$20M-$40M",
+  "primary_channels": ["paid_social", "display", "programmatic", "podcast_ads", "ooh", "search"],
+  "annual_revenue": "$15.7B",
+  "target_audience": "Music and podcast listeners aged 18-35, with freemium conversion focus",
+  "brand_voice": "Playful, culturally relevant, data-driven — famous for personalized year-in-review campaigns",
+  "key_products": ["Spotify Free (ad-supported)", "Spotify Premium", "Spotify for Podcasters", "Spotify Ads Manager"],
+  "social_presence": {
+    "instagram_followers": "11M",
+    "twitter_followers": "9.5M",
+    "tiktok_followers": "2.8M",
+    "youtube_subscribers": "1.6M",
+    "engagement_rate_avg": "2.9%"
+  },
+  "key_markets": ["Global — 180+ markets", "Strongest in US, UK, Brazil, Germany"],
+  "major_partnerships": ["Taylor Swift (exclusive releases historically)", "Joe Rogan podcast", "various label deals"],
+  "digital_maturity": "high",
+  "unique_asset": "Spotify Wrapped annual campaign is a cultural phenomenon — major user acquisition driver"
+}

@@ -1,0 +1,55 @@
+Generate a comprehensive client onboarding report for $client_name based on the research findings and any relevant context from past interactions.
+
+Research findings:
+$research_json
+
+$memory_context
+
+Generate a structured onboarding report as a JSON object in exactly this format:
+
+{
+  "client_name": "$client_name",
+  "generated_at": "ISO timestamp",
+  "executive_summary": "3-4 sentence overview of the client, their position, and the key opportunity for Digital Six",
+  "client_overview": {
+    "industry": "string",
+    "estimated_revenue": "string",
+    "digital_maturity": "low | medium | high",
+    "primary_channels": ["channel_1", "channel_2"],
+    "key_products_services": ["product_1"]
+  },
+  "competitive_analysis": {
+    "market_position": "string",
+    "key_competitors": [
+      {"name": "string", "key_threat": "string"}
+    ],
+    "competitive_advantage": "string"
+  },
+  "digital_marketing_assessment": {
+    "current_strengths": ["strength_1"],
+    "improvement_areas": ["area_1"],
+    "website_health": "good | fair | poor | unknown"
+  },
+  "recommendations": [
+    {
+      "priority": "high | medium | low",
+      "area": "string",
+      "recommendation": "Specific, actionable recommendation",
+      "rationale": "Why this recommendation based on the data"
+    }
+  ],
+  "channel_strategy": {
+    "primary_channels": ["channel_1"],
+    "emerging_opportunities": ["opportunity_1"],
+    "channels_to_avoid": ["channel_1"]
+  },
+  "next_steps": [
+    "Concrete next step 1",
+    "Concrete next step 2"
+  ],
+  "estimated_monthly_investment_range": "$X - $Y (estimate, pending discovery)",
+  "data_confidence": "high | medium | low",
+  "flagged_gaps": ["Any uncertainties that need follow-up"]
+}
+
+Respond ONLY with the JSON object. No preamble, no markdown fencing.
